@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "family-chat",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd server && node dist/index.js"],
+      "port": 3000
+    }
+  ]
+}

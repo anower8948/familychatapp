@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(node scripts/generate-icons.mjs)",
+      "Bash(npm run *)",
+      "Bash(npm init *)",
+      "Bash(node run-mongo.mjs)",
+      "Bash(MONGODB_URI=mongodb://127.0.0.1:27099/familychat JWT_SECRET=smoketest-secret PORT=3210 node dist/index.js)",
+      "Bash(curl -s http://localhost:3210/api/health)",
+      "Bash(MONGODB_URI=mongodb://127.0.0.1:27099/familychat npx tsx scripts/createAdmin.ts admin secret123 \"Admin\")",
+      "Bash(curl -s -X POST http://localhost:3210/api/auth/login -H 'Content-Type: application/json' -d '{\"username\":\"admin\",\"password\":\"secret123\"}')",
+      "Bash(node socket-test.mjs)",
+      "Bash(pkill -f \"node dist/index.js\")",
+      "Bash(pkill -f \"run-mongo.mjs\")",
+      "Bash(chmod +x deploy.sh)",
+      "Bash(bash -n deploy.sh)",
+      "Bash(./deploy.sh help *)",
+      "Bash(./deploy.sh badcommand *)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(./deploy.sh status *)",
+      "Bash(./deploy.sh backup *)",
+      "Bash(./deploy.sh install *)",
+      "Bash(bash -c 'source /dev/stdin <<EOF *)",
+      "Bash(bash -c ' *)"
+    ]
+  }
+}
